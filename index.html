@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo IA para Lojistas</title>
+<meta name="claude:search" content="Página de vendas do Turbo IA para Lojistas, um pacote de prompts e skills de IA para lojas de carros. Mostra dois vídeos do mascote robô, a lista do que vem no pacote, o preço e as perguntas frequentes. Fundo escuro com amarelo, parecida com uma landing page de produto digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#07080c;--panel:#141823;--line:#272d3b;--ink:#fff;--muted:#a9b1c2;--y:#ffd400;--ok:#2ee59d}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Montserrat,"Arial Black",sans-serif;font-weight:900;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:28px}
+h3{font-size:20px}
+p{margin:0}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;background:var(--y);color:#111;font:900 18px Montserrat,sans-serif;text-decoration:none;box-shadow:0 10px 40px rgba(255,212,0,.35)}
+.btn:hover{background:#ffe34d}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{color:var(--muted);font-size:14px;margin-top:14px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav b{font:900 20px Montserrat,sans-serif}
+nav a{font-weight:700;font-size:15px;color:var(--muted);text-decoration:none}
+.hero{background:radial-gradient(circle at 78% 40%,rgba(255,212,0,.18),transparent 55%),radial-gradient(circle at 10% 90%,rgba(31,111,235,.2),transparent 50%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.sub{font-size:19px;color:#d6dbe6;margin:20px 0 28px;max-width:34em}
+.bot{border-radius:50%;width:100%;max-width:440px;margin-left:auto;box-shadow:0 0 0 10px rgba(255,212,0,.18),0 40px 90px rgba(0,0,0,.6)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:760px}
+.vid video{width:100%;aspect-ratio:9/16;border-radius:22px;background:#000;border:1px solid var(--line)}
+.vid h3{margin-top:14px}
+.vid p{color:var(--muted);font-size:15px;margin-top:4px}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+.items{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.item{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px}
+.item strong{display:block;font:900 38px Montserrat,sans-serif;color:var(--y);line-height:1}
+.item h3{margin:10px 0 6px}
+.item p{color:var(--muted);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.step{border-top:4px solid var(--y);padding-top:16px}
+.step b{font:900 15px Montserrat,sans-serif;color:var(--y)}
+.step h3{margin:6px 0}
+.step p{color:var(--muted);font-size:15px}
+.who{display:flex;flex-wrap:wrap;gap:12px}
+.who span{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 18px;font-weight:700}
+.buy .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.buy img{border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.price{font:900 clamp(56px,8vw,84px) Montserrat,sans-serif;line-height:1;margin:10px 0 6px}
+.price small{font-size:22px;vertical-align:top;margin-right:6px}
+.buy ul{padding-left:20px;margin:18px 0 26px;color:#d6dbe6}
+.buy li{margin:6px 0}
+.guar{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px 18px;border:1px solid var(--ok);border-radius:16px;color:#d6dbe6;font-size:15px}
+.guar b{font:900 30px Montserrat,sans-serif;color:var(--ok);flex:none}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:44px;display:flex;align-items:center}
+details p{color:var(--muted);margin-top:8px;max-width:60em}
+footer{padding:32px max(5vw,16px);border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer p{margin-top:6px}
+@media(max-width:760px){.hero .wrap,.buy .wrap{grid-template-columns:1fr}.bot{max-width:300px;margin:0 auto;grid-row:1}.steps{grid-template-columns:1fr}}
+@media(max-width:460px){.vids{grid-template-columns:1fr;max-width:320px;margin:0 auto}}
+</style>
+</head>
+<body>
+<nav><b>Turbo IA</b><a href="https://www.instagram.com/turbo.ia.br/">@turbo.ia.br</a></nav>
+
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>A IA que faz o marketing da sua loja de carros</h1>
+      <p class="sub">Você coloca os dados do carro e recebe pronto o anúncio da OLX e da Webmotors, a legenda do Instagram, o roteiro do vídeo e a resposta do WhatsApp.</p>
+      <a class="btn" href="https://pay.kiwify.com.br/LUj5nKY">Quero o meu por R$ 47</a>
+      <p class="note">Pagamento pela Kiwify · acesso na hora · 7 dias de garantia</p>
+      <div class="chips"><span>OLX</span><span>Webmotors</span><span>Instagram</span><span>TikTok</span><span>WhatsApp</span></div>
+    </div>
+    <img class="bot" src="robo.jpg" alt="Turbinho, o robô mascote da Turbo IA, acenando">
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Veja funcionando</h2>
+    <div class="vids">
+      <div class="vid">
+        <video src="video-anuncio.mp4" poster="poster-anuncio.jpg" controls playsinline preload="none"></video>
+        <h3>Anúncio completo em 10 segundos</h3>
+        <p>Modelo, ano, km e 3 fotos viram anúncio da OLX, da Webmotors e legenda do Instagram.</p>
+      </div>
+      <div class="vid">
+        <video src="video-whatsapp.mp4" poster="poster-whatsapp.jpg" controls playsinline preload="none"></video>
+        <h3>Resposta de WhatsApp em 3 segundos</h3>
+        <p>Preço, troca e financiamento respondidos do jeito da sua loja, até de madrugada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>O que vem no pacote</h2>
+    <div class="items" id="items"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div class="step"><b>Passo 1</b><h3>Baixe o pacote</h3><p>Logo depois da compra você recebe o acesso por e-mail, com o e-book e as skills.</p></div>
+      <div class="step"><b>Passo 2</b><h3>Copie o prompt</h3><p>Abra o ChatGPT, o Claude ou o Gemini, cole o prompt e troque pelos dados do seu carro.</p></div>
+      <div class="step"><b>Passo 3</b><h3>Publique</h3><p>Copie o texto pronto para a OLX, a Webmotors, o Instagram ou o WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Para quem é</h2>
+    <div class="who"><span>Dono de garagem e revenda de seminovos</span><span>Vendedor de loja de carros</span><span>Quem anuncia na OLX e na Webmotors</span><span>Quem quer postar vídeo sem perder o dia</span></div>
+  </div>
+</section>
+
+<section class="band buy" id="comprar">
+  <div class="wrap">
+    <img src="capa.png" alt="Capa do Turbo IA para Lojistas com o robô Turbinho">
+    <div>
+      <h2 style="margin-bottom:0">Turbo IA para Lojistas</h2>
+      <p class="price"><small>R$</small>47</p>
+      <p class="note" style="margin-top:0">Pagamento único. Sem mensalidade.</p>
+      <ul>
+        <li>E-book com os 5 prompts mestres</li>
+        <li>30 ideias de vídeo e 10 roteiros prontos</li>
+        <li>25 respostas de WhatsApp</li>
+        <li>Guia de fotos, guia do sistema de gestão e calendário de 30 dias</li>
+        <li>5 skills para instalar no Claude</li>
+      </ul>
+      <a class="btn" href="https://pay.kiwify.com.br/LUj5nKY">Quero o meu agora</a>
+      <div class="guar"><b>7 dias</b><span>Se não gostar, peça o reembolso pela Kiwify dentro de 7 dias e receba 100% de volta.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<footer>
+  <b>Turbo IA</b> · <a href="https://www.instagram.com/turbo.ia.br/">@turbo.ia.br</a>
+  <p>Dúvidas: chame no direct do Instagram.</p>
+  <p>Foto do carro nos vídeos: "Toyota Corolla 2.0 XEi 2021" por RL GNZLZ (CC BY-SA 2.0, Wikimedia Commons).</p>
+</footer>
+
+<script>
+{
+  const items = [
+    ["5", "Prompts mestres", "Anúncio da OLX, anúncio da Webmotors, legenda, roteiro de vídeo e resposta de WhatsApp."],
+    ["30", "Ideias de vídeo", "Para Reels e TikTok: preço revelado, antes e depois, mito ou verdade e mais. As que mais trazem cliente vêm marcadas."],
+    ["10", "Roteiros prontos", "Cena por cena: o que filmar, o que falar e o que escrever na tela. É só trocar pelo carro do seu pátio."],
+    ["25", "Respostas de WhatsApp", "Preço, troca, financiamento, \"ainda tá disponível?\" e as situações do dia a dia."],
+    ["12", "Fotos que vendem", "A ordem e o ângulo das fotos que todo anúncio de carro precisa."],
+    ["30", "Dias de calendário", "O que postar em cada dia do mês, sem precisar pensar."],
+    ["1", "Guia de sistema de gestão", "Como montar o seu sistema com aba de marketing, usando as integrações oficiais."],
+    ["5", "Skills para o Claude", "Instale uma vez e peça o anúncio sem copiar prompt."]
+  ];
+  document.getElementById("items").innerHTML = items.map(([n, t, d]) =>
+    `<div class="item"><strong>${n}</strong><h3>${t}</h3><p>${d}</p></div>`).join("");
+
+  const faq = [
+    ["Preciso saber mexer com IA?", "Não. É copiar, colar e trocar os dados do carro. O e-book mostra o passo a passo."],
+    ["Preciso pagar alguma IA?", "Não. Os prompts funcionam nas versões gratuitas do ChatGPT, do Claude e do Gemini."],
+    ["Como eu recebo?", "Na hora, por e-mail, logo depois da compra. O acesso fica na área de membros da Kiwify."],
+    ["O sistema de gestão vem pronto?", "Não. Vem o guia e o prompt para montar o seu. As integrações com OLX, Webmotors, Instagram e TikTok são feitas pelos canais oficiais de cada plataforma."],
+    ["E se eu não gostar?", "Você tem 7 dias de garantia. Pede o reembolso pela Kiwify e recebe 100% de volta."]
+  ];
+  document.getElementById("faq").innerHTML = faq.map(([q, a]) =>
+    `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+}
+</script>
+</body>
+</html>
